@@ -3,7 +3,7 @@ Here are some notes I made while learning my way around this project.
 I thought I'd leave them here instead of just on my computer.
 
 # How's expungement work?
-The rules for expungement eligibility are in the repo files in `docs/original_determination_guide.pdf`
+The rules for expungement eligibility are in the repo files in [docs/original_determination_guide.pdf](https://github.com/codefordc/rfj_expungement/blob/master/docs/original_determination_guide.pdf).
 
 # How's this project work?
 To learn about the layout of the code:  
